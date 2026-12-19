@@ -15,7 +15,9 @@ const posts =
     : null;
 
 if (!Array.isArray(posts) || posts.length < 1 || posts.length > 4) {
-  console.error('POSTS.json must name between 1 and 4 X posts.');
+  console.error(
+    'POSTS.json must name between 1 and 4 X posts; fill it with the quote-post addresses before submitting.',
+  );
   process.exit(1);
 }
 
